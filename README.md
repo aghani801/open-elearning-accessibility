@@ -27,3 +27,8 @@ Node.js 22 or later: `npm test` and `npm run check`. No runtime dependencies. In
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), [ROADMAP.md](ROADMAP.md) and [LICENSE](LICENSE) (MIT). Use synthetic examples only. No affiliation with standards bodies.
+
+
+## Interface preview
+
+![Cropped preview of the locally tested application](docs/preview.webp)
