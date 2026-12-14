@@ -1,0 +1,2 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {contrast,luminance,audit} from '../core.js';
+test('black white contrast 21',()=>assert.equal(contrast('#000000','#ffffff'),21));test('same color contrast 1',()=>assert.equal(contrast('#abcdef','#abcdef'),1));test('symmetry',()=>assert.equal(contrast('#123456','#ffffff'),contrast('#ffffff','#123456')));test('invalid colors',()=>assert.throws(()=>luminance('#fff')));test('empty document flags language and title',()=>assert.equal(audit({querySelector:()=>null,querySelectorAll:()=>[]}).length,2));
